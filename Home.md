@@ -226,7 +226,7 @@ Loot crates include: Basic, Elite, Mine, Normal, Normal2
 
 * This update 2.0.14
 * Fixed not being able to craft multiple poles with /makepole command 
-* + solved losing a stack of spears.
+* Fixed losing a stack of spears.
 * Added basic value updater feature to config. 
 
 * This update 2.0.13
